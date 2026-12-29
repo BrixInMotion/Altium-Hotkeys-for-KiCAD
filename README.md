@@ -1,17 +1,14 @@
 # KiCad 10: Altium-Style Keyboard Shortcuts
 
-The file `user.hotkeys` replaces the default keyboard shortcuts of KiCad 10.0 with those of Altium Designer wherever a matching function exists. It changes 111 of 890 entries; all others keep the KiCad default.
+The file `Altium.hotkeys` replaces the default keyboard shortcuts of KiCad 10.0 with those of Altium Designer wherever a matching function exists. It changes 111 of 890 entries; all others keep the KiCad default.
 
 - **76 functions** now use the shortcut from the Altium documentation.
 - **35 functions** use a free key that does not come from Altium. In most cases, their old shortcut was needed for an Altium function.
-- **≈** marks functions that only roughly match their Altium counterpart.
-
-> **Status:** The assignments were checked for duplicates by script but have not yet been tested in KiCad itself. See "Please test".
 
 ## Installation
 
-1. Back up your current shortcuts: copy your own `user.hotkeys` from the KiCad configuration folder (on Windows usually `%APPDATA%\kicad\10.0`).
-2. In KiCad, open *Preferences → Hotkeys*, import the new `user.hotkeys` and confirm with *OK*.
+1. Back up your current shortcuts: copy your own `user.hotkeys` from the KiCad configuration folder (on Windows usually `%APPDATA%\kicad\10.0`, on Ubuntu usually `~/.config/kicad/10.0/`).
+2. In KiCad, open *Preferences → Hotkeys*, import the new `Altium.hotkeys` and confirm with *OK*.
 3. To go back, import your backup or reset the shortcuts to their defaults in the same dialog.
 
 Press `Ctrl+F1` in KiCad at any time to see the list of active shortcuts.
@@ -36,9 +33,10 @@ Press `Ctrl+F1` in KiCad at any time to see the list of active shortcuts.
 
 ## All changed shortcuts
 
-"–" means not assigned before. `Num Pad` refers to the numeric keypad. Each table lists the Altium shortcuts first, followed by the functions moved to a free key.
+- "–" means not assigned before. `Num Pad` refers to the numeric keypad. Each table lists the Altium shortcuts first, followed by the functions moved to a free key. 
+- "**≈**" marks functions that only roughly match their Altium counterpart.
 
-### General (all editors) (31)
+### General (all editors)
 
 | Function | Old (KiCad) | New |
 |---|---|---|
@@ -74,7 +72,7 @@ Press `Ctrl+F1` in KiCad at any time to see the list of active shortcuts.
 | Finish current action | `End` | `Shift+End` |
 | Search panel | `Ctrl+G` | `Ctrl+Alt+G` |
 
-### Schematic Editor (17)
+### Schematic Editor
 
 | Function | Old (KiCad) | New |
 |---|---|---|
@@ -96,7 +94,7 @@ Press `Ctrl+F1` in KiCad at any time to see the list of active shortcuts.
 | Next schematic sheet | `PgDn` | `Alt+PgDn` |
 | Previous schematic sheet | `PgUp` | `Alt+PgUp` |
 
-### PCB Editor (46)
+### PCB Editor
 
 | Function | Old (KiCad) | New |
 |---|---|---|
@@ -147,7 +145,7 @@ Press `Ctrl+F1` in KiCad at any time to see the list of active shortcuts.
 | 45° corners (while routing) | `Ctrl+W` | `Ctrl+Alt+Shift+W` |
 | Add corner | `Ins` | `Shift+Ins` |
 
-### 3D Viewer (15)
+### 3D Viewer
 
 | Function | Old (KiCad) | New |
 |---|---|---|
@@ -167,7 +165,7 @@ Press `Ctrl+F1` in KiCad at any time to see the list of active shortcuts.
 | View from right | `X` | `Ctrl+Num Pad 3` or `X` |
 | View from top | `Z` | `0` or `Num Pad 1` |
 
-### Gerber Viewer (2)
+### Gerber Viewer
 
 | Function | Old (KiCad) | New |
 |---|---|---|
@@ -181,12 +179,6 @@ Press `Ctrl+F1` in KiCad at any time to see the list of active shortcuts.
 - **Num Lock** should be on for the numeric keypad shortcuts.
 - **`Ctrl+Alt` shortcuts:** On keyboard layouts with an `AltGr` key, Windows treats `AltGr` as `Ctrl+Alt`.
 - **`Alt+Shift`** switches the input language on Windows if more than one is installed. You can turn this off in the Windows settings if it gets in the way.
-
-## Please test
-
-- **3D Viewer:** The rotation direction of `Num Pad 2/4/6/8` may be reversed. If so, swap the two shortcuts for the affected axis.
-- **Project Manager:** `Ctrl+M` opens the Plugin and Content Manager there and may conflict with Measure. `Ctrl+G` (Gerber Viewer) was already assigned twice by default.
-- **Linux/macOS:** `Ctrl+W` may be reserved for closing windows. If so, assign a different shortcut for drawing wires and routing tracks.
 
 ## Sources
 
